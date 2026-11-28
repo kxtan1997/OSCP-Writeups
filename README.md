@@ -48,4 +48,5 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |
 | [Sea](Proving-Ground-Practice/Sea.md) | Linux | Intermediate |
 | [SpiderSociety](Proving-Ground-Practice/SpiderSociety.md) | Linux | Intermediate |
+| [SPX](Proving-Ground-Practice/SPX.md) | Linux | Intermediate |
 | [Workaholic](Proving-Ground-Practice/Workaholic.md) | Linux | Intermediate |

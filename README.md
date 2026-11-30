@@ -46,6 +46,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Twiggy](Proving-Ground-Practice/Twiggy.md) | Linux | Easy |
 | [BitForge](Proving-Ground-Practice/BitForge.md) | Linux | Intermediate |
 | [Fired](Proving-Ground-Practice/Fired.md) | Linux | Intermediate |
+| [Flu](Proving-Ground-Practice/Flu.md) | Linux | Intermediate |
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |
 | [Scrutiny](Proving-Ground-Practice/Scrutiny.md) | Linux | Intermediate |
 | [Sea](Proving-Ground-Practice/Sea.md) | Linux | Intermediate |

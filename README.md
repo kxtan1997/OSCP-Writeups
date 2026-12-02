@@ -48,6 +48,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Fired](Proving-Ground-Practice/Fired.md) | Linux | Intermediate |
 | [Flu](Proving-Ground-Practice/Flu.md) | Linux | Intermediate |
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |
+| [LaVita](Proving-Ground-Practice/LaVita.md) | Linux | Intermediate |
 | [Scrutiny](Proving-Ground-Practice/Scrutiny.md) | Linux | Intermediate |
 | [Sea](Proving-Ground-Practice/Sea.md) | Linux | Intermediate |
 | [SpiderSociety](Proving-Ground-Practice/SpiderSociety.md) | Linux | Intermediate |

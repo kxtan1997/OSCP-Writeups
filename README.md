@@ -9,6 +9,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Amaterasu](Proving-Ground-Play/Amaterasu.md) | Linux | Easy |
 | [BBSCute](Proving-Ground-Play/BBSCute.md) | Linux | Easy |
 | [Blogger](Proving-Ground-Play/Blogger.md) | Linux | Easy |
+| [BTRSys2.1](Proving-Ground-Play/BTRSys2.1.md) | Linux | Easy |
 | [ColdBoxEasy](Proving-Ground-Play/ColdBoxEasy.md) | Linux | Easy |
 | [DriftingBlues6](Proving-Ground-Play/DriftingBlues6.md) | Linux | Easy |
 | [FunboxEasyEnum](Proving-Ground-Play/FunboxEasyEnum.md) | Linux | Easy |

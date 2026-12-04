@@ -52,6 +52,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |
 | [LaVita](Proving-Ground-Practice/LaVita.md) | Linux | Intermediate |
 | [Ochima](Proving-Ground-Practice/Ochima.md) | Linux | Intermediate |
+| [plum](Proving-Ground-Practice/plum.md) | Linux | Intermediate |
 | [press](Proving-Ground-Practice/press.md) | Linux | Intermediate |
 | [Scrutiny](Proving-Ground-Practice/Scrutiny.md) | Linux | Intermediate |
 | [Sea](Proving-Ground-Practice/Sea.md) | Linux | Intermediate |

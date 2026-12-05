@@ -2,7 +2,7 @@
 
 ## Initial access
 
-Run `autorecon` to enumerate the target:
+Ran `autorecon` to enumerate the target:
 
 ```
 sudo autorecon 192.168.239.136
@@ -65,7 +65,7 @@ Logging into `https://192.168.239.136/nagiosxi/login.php` returned `Invalid user
 Checked vulnerabilities for Nagios XI 5.6.0 using `searchsploit` with no results. Expanded the search scope:
 
 ```
-searchsploit nagios xi | grep -i remote      
+searchsploit nagios xi | grep -i remote
 Nagios XI - 'login.php' Multiple Cross-Site Scripting Vulnerabilities                                                                                                                                     | linux/remote/34507.txt
 Nagios XI - 'tfPassword' SQL Injection                                                                                                                                                                    | php/remote/38827.txt
 Nagios XI - 'users.php' SQL Injection                                                                                                                                                                     | multiple/remote/34523.txt

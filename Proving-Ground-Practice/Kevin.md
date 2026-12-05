@@ -2,7 +2,7 @@
 
 ## Initial access
 
-Run `autorecon` to enumerate the target:
+Ran `autorecon` to enumerate the target:
 
 ```
 sudo autorecon 192.168.239.45

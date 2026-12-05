@@ -35,7 +35,7 @@ Retrieved the `proof.txt` flag:
 
 ```
 root@pyloader:~/.pyload/data# cd /root
-root@pyloader:~# cat proof.txt 
+root@pyloader:~# cat proof.txt
 fabd0db21179ffe31db362b848b25eb8
 ```
 

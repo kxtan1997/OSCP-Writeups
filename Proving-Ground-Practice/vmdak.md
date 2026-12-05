@@ -143,7 +143,7 @@ www-data
 Searched for `local.txt`:
 
 ```
-www-data@BitForge:/var/www/plan.bitforge.lab/public_html/www/upload/files/hrxk28$ find / -name local.txt 2>/dev/null
+www-data@vmdak:/$ find / -name local.txt 2>/dev/null
 ```
 
 The file appeared to be in another user's directory and was inaccessible as `www-data`. Listed users on the target machine:

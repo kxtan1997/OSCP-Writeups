@@ -2,7 +2,7 @@
 
 ## Initial access
 
-Run `autorecon` to enumerate open ports and services:
+Ran `autorecon` to enumerate open ports and services:
 
 ```
 sudo autorecon 192.168.229.249
@@ -126,7 +126,7 @@ curl -X POST -F "file=@linpeas.sh.txt" -F "filename=/home/alfredo/linpeas.sh" ht
 [alfredo@fedora ~]$ ./linpeas.sh
 ```
 
-LinPEAS identified a cron job running as root every minute:
+`linpeas.sh` identified a cron job running as root every minute:
 
 ```
 */1 * * * * root /usr/local/bin/backup-flask.sh

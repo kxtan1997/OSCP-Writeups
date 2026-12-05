@@ -5,7 +5,7 @@
 Ran an automated enumeration scan against the target host.
 
 ```
-sudo autorecon 192.168.229.249
+sudo autorecon 192.168.224.162
 ```
 
 The scan revealed four open ports:

@@ -24,7 +24,7 @@ session setup failed: NT_STATUS_ACCESS_DENIED
 
 nxc smb 192.168.112.189 -u '' -p '' --shares
 SMB         192.168.112.189 445    SQUID            [*] Windows 10 / Server 2019 Build 17763 x64 (name:SQUID) (domain:SQUID) (signing:True) (SMBv1:None)
-SMB         192.168.112.189 445    SQUID            [-] SQUID\: STATUS_ACCESS_DENIED 
+SMB         192.168.112.189 445    SQUID            [-] SQUID\: STATUS_ACCESS_DENIED
 SMB         192.168.112.189 445    SQUID            [-] Error enumerating shares: Error occurs while reading from remote(104)
 
 enum4linux-ng 192.168.112.189 -A -Gm -R -t 15
@@ -218,7 +218,7 @@ C:\Windows\system32>whoami /priv
 PRIVILEGES INFORMATION
 ----------------------
 
-Privilege Name                Description                               State  
+Privilege Name                Description                               State
 ============================= ========================================= =======
 SeAssignPrimaryTokenPrivilege Replace a process level token             Enabled
 SeIncreaseQuotaPrivilege      Adjust memory quotas for a process        Enabled

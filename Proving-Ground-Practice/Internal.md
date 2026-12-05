@@ -28,13 +28,13 @@ nmap -sVC -p- -v -T4 -sT --open 192.168.239.40
 ...
 PORT      STATE SERVICE       VERSION
 53/tcp    open  domain        Microsoft DNS 6.0.6001 (17714650) (Windows Server 2008 SP1)
-| dns-nsid: 
+| dns-nsid:
 |_  bind.version: Microsoft DNS 6.0.6001 (17714650)
 135/tcp   open  msrpc         Microsoft Windows RPC
 139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
 445/tcp   open  microsoft-ds  Windows Server (R) 2008 Standard 6001 Service Pack 1 microsoft-ds (workgroup: WORKGROUP)
 3389/tcp  open  ms-wbt-server Microsoft Terminal Service
-| rdp-ntlm-info: 
+| rdp-ntlm-info:
 |   Target_Name: INTERNAL
 |   NetBIOS_Domain_Name: INTERNAL
 |   NetBIOS_Computer_Name: INTERNAL
@@ -74,7 +74,7 @@ Key findings from the nmap scan:
 SMB enumeration was performed to check for anonymous access and share enumeration:
 
 ```
-smbclient -L //192.168.239.40/ -N 
+smbclient -L //192.168.239.40/ -N
 Anonymous login successful
 
 	Sharename       Type      Comment
@@ -89,24 +89,24 @@ SMB         192.168.239.40  445    INTERNAL         [-] internal\any: STATUS_LOG
 
 nxc smb 192.168.239.40 -u '' -p '' -M spider_plus
 SMB         192.168.239.40  445    INTERNAL         [*] Windows Server (R) 2008 Standard 6001 Service Pack 1 x32 (name:INTERNAL) (domain:internal) (signing:False) (SMBv1:True) (Null Auth:True)
-SMB         192.168.239.40  445    INTERNAL         [+] internal\: 
+SMB         192.168.239.40  445    INTERNAL         [+] internal\:
 SPIDER_PLUS 192.168.239.40  445    INTERNAL         [+] saved share-file metadata to "/home/kali/.nxc/modules/nxc_spider_plus/192.168.239.40.json".
 SPIDER_PLUS 192.168.239.40  445    INTERNAL         [*] Total folders found:  0
 SPIDER_PLUS 192.168.239.40  445    INTERNAL         [*] Total files found:    0
 
 nmap --script smb-enum-shares,smb-enum-users -p 139,445 192.168.239.40
 ...
-\\192.168.239.40\ADMIN$: 
+\\192.168.239.40\ADMIN$:
 |     warning: Couldn't get details for share: NT_STATUS_ACCESS_DENIED
 |     Anonymous access: <none>
 ...
 |     warning: Couldn't get details for share: NT_STATUS_ACCESS_DENIED
 |     Anonymous access: <none>
-\\192.168.239.40\IPC$: 
+\\192.168.239.40\IPC$:
 |     warning: Couldn't get details for share: NT_STATUS_ACCESS_DENIED
 |     Anonymous access: READ
 ...
-\\192.168.239.40\PUBLIC: 
+\\192.168.239.40\PUBLIC:
 |     warning: Couldn't get details for share: NT_STATUS_ACCESS_DENIED
 |     Anonymous access: <none>
 
@@ -151,7 +151,7 @@ Port **5357** (WSDAPI / Web Services for Devices) was investigated online — [P
 Returned to SMB vulnerability scanning. The initial `autorecon` scan had filtered out certain vulnerability checks:
 
 ```
-nmap --script smb-vuln* -p 139,445 192.168.239.40                     
+nmap --script smb-vuln* -p 139,445 192.168.239.40
 ...
 PORT    STATE SERVICE
 139/tcp open  netbios-ssn
@@ -160,7 +160,7 @@ PORT    STATE SERVICE
 Host script results:
 |_smb-vuln-ms10-061: SMB: Failed to connect to host: TIMEOUT
 |_smb-vuln-ms10-054: false
-| smb-vuln-cve2009-3103: 
+| smb-vuln-cve2009-3103:
 |   VULNERABLE:
 |   SMBv2 exploit (CVE-2009-3103, Microsoft Security Advisory 975497)
 |     State: VULNERABLE
@@ -171,7 +171,7 @@ Host script results:
 |       denial of service (system crash) via an & (ampersand) character in a Process ID High header field in a NEGOTIATE
 |       PROTOCOL REQUEST packet, which triggers an attempted dereference of an out-of-bounds memory location,
 |       aka "SMBv2 Negotiation Vulnerability."
-|       
+|
 |     Disclosure date: 2009-09-08
 |     References:
 |       http://www.cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2009-3103

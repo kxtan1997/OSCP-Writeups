@@ -47,6 +47,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Twiggy](Proving-Ground-Practice/Twiggy.md) | Linux | Easy |
 | [BitForge](Proving-Ground-Practice/BitForge.md) | Linux | Intermediate |
 | [CVE-2023-6019](Proving-Ground-Practice/CVE-2023-6019.md) | Linux | Intermediate |
+| [DVR4](Proving-Ground-Practice/DVR4.md) | Windows | Intermediate |
 | [Fired](Proving-Ground-Practice/Fired.md) | Linux | Intermediate |
 | [Flu](Proving-Ground-Practice/Flu.md) | Linux | Intermediate |
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |

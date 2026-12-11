@@ -54,6 +54,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Hepet](Proving-Ground-Practice/Hepet.md) | Windows | Intermediate |
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |
 | [LaVita](Proving-Ground-Practice/LaVita.md) | Linux | Intermediate |
+| [Medjed](Proving-Ground-Practice/Medjed.md) | Windows | Intermediate |
 | [Ochima](Proving-Ground-Practice/Ochima.md) | Linux | Intermediate |
 | [pc](Proving-Ground-Practice/pc.md) | Linux | Intermediate |
 | [plum](Proving-Ground-Practice/plum.md) | Linux | Intermediate |

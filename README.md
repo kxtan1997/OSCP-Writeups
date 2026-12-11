@@ -51,6 +51,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [DVR4](Proving-Ground-Practice/DVR4.md) | Windows | Intermediate |
 | [Fired](Proving-Ground-Practice/Fired.md) | Linux | Intermediate |
 | [Flu](Proving-Ground-Practice/Flu.md) | Linux | Intermediate |
+| [Hepet](Proving-Ground-Practice/Hepet.md) | Windows | Intermediate |
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |
 | [LaVita](Proving-Ground-Practice/LaVita.md) | Linux | Intermediate |
 | [Ochima](Proving-Ground-Practice/Ochima.md) | Linux | Intermediate |

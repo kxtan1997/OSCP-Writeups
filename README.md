@@ -63,6 +63,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [pyLoader](Proving-Ground-Practice/pyLoader.md) | Linux | Intermediate |
 | [Scrutiny](Proving-Ground-Practice/Scrutiny.md) | Linux | Intermediate |
 | [Sea](Proving-Ground-Practice/Sea.md) | Linux | Intermediate |
+| [Shenzi](Proving-Ground-Practice/Shenzi.md) | Windows | Intermediate |
 | [SpiderSociety](Proving-Ground-Practice/SpiderSociety.md) | Linux | Intermediate |
 | [SPX](Proving-Ground-Practice/SPX.md) | Linux | Intermediate |
 | [vmdak](Proving-Ground-Practice/vmdak.md) | Linux | Intermediate |

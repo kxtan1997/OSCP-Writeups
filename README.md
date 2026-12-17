@@ -56,6 +56,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [Jacko](Proving-Ground-Practice/Jacko.md) | Windows | Intermediate |
 | [Jordak](Proving-Ground-Practice/Jordak.md) | Linux | Intermediate |
 | [LaVita](Proving-Ground-Practice/LaVita.md) | Linux | Intermediate |
+| [law](Proving-Ground-Practice/law.md) | Linux | Intermediate |
 | [Medjed](Proving-Ground-Practice/Medjed.md) | Windows | Intermediate |
 | [Nickel](Proving-Ground-Practice/Nickel.md) | Windows | Intermediate |
 | [Ochima](Proving-Ground-Practice/Ochima.md) | Linux | Intermediate |

@@ -45,6 +45,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [RubyDome](Proving-Ground-Practice/RubyDome.md) | Linux | Easy |
 | [Squid](Proving-Ground-Practice/Squid.md) | Windows | Easy |
 | [Twiggy](Proving-Ground-Practice/Twiggy.md) | Linux | Easy |
+| [AuthBy](Proving-Ground-Practice/AuthBy.md) | Windows | Intermediate |
 | [BitForge](Proving-Ground-Practice/BitForge.md) | Linux | Intermediate |
 | [Craft](Proving-Ground-Practice/Craft.md) | Windows | Intermediate |
 | [CVE-2023-6019](Proving-Ground-Practice/CVE-2023-6019.md) | Linux | Intermediate |

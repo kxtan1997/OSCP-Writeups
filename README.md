@@ -68,6 +68,7 @@ Proving Grounds write-ups completed as part of OSCP preparation.
 | [plum](Proving-Ground-Practice/plum.md) | Linux | Intermediate |
 | [press](Proving-Ground-Practice/press.md) | Linux | Intermediate |
 | [pyLoader](Proving-Ground-Practice/pyLoader.md) | Linux | Intermediate |
+| [Resourced](Proving-Ground-Practice/Resourced.md) | Windows | Intermediate |
 | [Scrutiny](Proving-Ground-Practice/Scrutiny.md) | Linux | Intermediate |
 | [Sea](Proving-Ground-Practice/Sea.md) | Linux | Intermediate |
 | [Shenzi](Proving-Ground-Practice/Shenzi.md) | Windows | Intermediate |
